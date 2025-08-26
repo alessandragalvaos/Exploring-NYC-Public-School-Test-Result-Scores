@@ -29,5 +29,13 @@ The DataFrame should contain one row, with:
 "std_SAT" - the standard deviation of "total_SAT".
 Round all numeric values to two decimal places.
 
+<div align="center">
+  <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/3b5ae474-12f8-46a1-a9e2-372d2cea9898" />
+  <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/c85225ac-d367-4a0f-ae62-992d0492ef97" />
+
+
+
+
+ 
 
 Com esse projeto consegui colocar em prática alguns conceitos estudados.
